@@ -2,6 +2,56 @@
   "child_1": {
     "next_week": [
       {
+        "date": "2026-12-07",
+        "day": "maanantai",
+        "lunch": [
+          "Broilercurrykastiketta",
+          "Täysjyväriisi",
+          "Lämmin kasvis",
+          "Salaattia"
+        ]
+      },
+      {
+        "date": "2026-12-08",
+        "day": "tiistai",
+        "lunch": [
+          "Tonnikalapasta",
+          "Pehmeä leipä",
+          "Salaattia"
+        ]
+      },
+      {
+        "date": "2026-12-09",
+        "day": "keskiviikko",
+        "lunch": [
+          "Härkistäytettä",
+          "Vehnätortilloja",
+          "Salaattia"
+        ]
+      },
+      {
+        "date": "2026-12-10",
+        "day": "torstai",
+        "lunch": [
+          "Broilerikeittoa",
+          "Mangopuuroa",
+          "Tuorepalaa",
+          "Hedelmää",
+          "Pehmeä leipä"
+        ]
+      },
+      {
+        "date": "2026-12-11",
+        "day": "perjantai",
+        "lunch": [
+          "Uunimakkaraa",
+          "Perunasosetta",
+          "Salaattia"
+        ]
+      }
+    ],
+    "this_week": [
+      {
         "date": "2026-11-30",
         "day": "maanantai",
         "lunch": [
@@ -51,62 +101,103 @@
           "Salaattia"
         ]
       }
-    ],
-    "this_week": [
-      {
-        "date": "2026-11-23",
-        "day": "maanantai",
-        "lunch": [
-          "Paneroitu kalapihvi",
-          "Ruohosipuli-kermaviilikastike",
-          "Keitettyjä perunoita",
-          "Salaattia"
-        ]
-      },
-      {
-        "date": "2026-11-24",
-        "day": "tiistai",
-        "lunch": [
-          "Pinaattiohukaisia",
-          "Puolukkahilloa",
-          "Perunasosetta",
-          "Salaattia",
-          "Pehmeä leipä"
-        ]
-      },
-      {
-        "date": "2026-11-25",
-        "day": "keskiviikko",
-        "lunch": [
-          "Broilerikiusaus",
-          "Lämmin kasvis",
-          "Salaattia"
-        ]
-      },
-      {
-        "date": "2026-11-26",
-        "day": "torstai",
-        "lunch": [
-          "Riisipuuro",
-          "Kanelisokeria",
-          "Tuorepalaa",
-          "Hedelmää",
-          "Pehmeä leipä"
-        ]
-      },
-      {
-        "date": "2026-11-27",
-        "day": "perjantai",
-        "lunch": [
-          "Chili con carnea",
-          "Keitettyjä perunoita",
-          "Salaattia"
-        ]
-      }
     ]
   },
   "child_2": {
     "next_week": [
+      {
+        "date": "2026-12-07",
+        "lunch": [
+          "Bolognese",
+          "Cappelli-pasta, täysjyvä",
+          "Jäävuorisalaatti",
+          "Porkkanaraaste",
+          "Kurkkuviipale",
+          "Salaatti, tomaatti-punasipuli"
+        ],
+        "ok": true,
+        "vegetarian_lunch": [
+          "Kasvisbolognese",
+          "Cappelli-pasta, täysjyvä",
+          "Jäävuorisalaatti",
+          "Porkkanaraaste",
+          "Kurkkuviipale",
+          "Salaatti, tomaatti-punasipuli"
+        ]
+      },
+      {
+        "date": "2026-12-08",
+        "lunch": [
+          "Sibeliuksen päivä",
+          "Riista-pekoni-perunavuoka",
+          "Salaatti, kaali-puolukkaraaste",
+          "Salaatti, tilli-kurkut (etikka)",
+          "Jäävuorisalaatti",
+          "Tomaattilohko",
+          "Omena"
+        ],
+        "ok": true,
+        "vegetarian_lunch": [
+          "Sibeliuksen päivä",
+          "Mifu-sieni-perunavuoka",
+          "Salaatti, kaali-puolukkaraaste",
+          "Salaatti, tilli-kurkut (etikka)",
+          "Jäävuorisalaatti",
+          "Tomaattilohko",
+          "Omena"
+        ]
+      },
+      {
+        "date": "2026-12-09",
+        "lunch": [
+          "Broilerinuggetit",
+          "Perunasose",
+          "Currymajoneesi",
+          "Porkkanaraaste",
+          "Tomaatti-kukkakaalisalaatti",
+          "Kurkkukuutio",
+          "Kurpitsasalaatti"
+        ],
+        "ok": true,
+        "vegetarian_lunch": [
+          "Kasvisnugget",
+          "Perunasose",
+          "Porkkanaraaste",
+          "Tomaatti-kukkakaalisalaatti",
+          "Kurkkukuutio",
+          "Kurpitsasalaatti"
+        ]
+      },
+      {
+        "date": "2026-12-10",
+        "lunch": [
+          "Lohikeitto",
+          "Saaristolaisleipä",
+          "Mehukiisseli"
+        ],
+        "ok": true,
+        "vegetarian_lunch": [
+          "Kermainen parsakaalikeitto",
+          "Saaristolaisleipä",
+          "Mehukiisseli"
+        ]
+      },
+      {
+        "date": "2026-12-11",
+        "lunch": [
+          "Pinaattiohukainen",
+          "Puolukkahillo",
+          "Mansikkahillo",
+          "Juustoinen pastasalaatti",
+          "Perunasalaatti",
+          "Jäävuorisalaatti",
+          "Kurkkusuikale"
+        ],
+        "ok": true,
+        "vegetarian_lunch": []
+      }
+    ],
+    "this_week": [
       {
         "date": "2026-11-30",
         "lunch": [
@@ -120,7 +211,7 @@
         ],
         "ok": true,
         "vegetarian_lunch": [
-          "Quornia Intialaisittain ",
+          "Tofua Intialaisittain",
           "Riisi",
           "Maissisalaatti",
           "Kurkkukuutio",
@@ -210,118 +301,9 @@
           "Hedelmä"
         ]
       }
-    ],
-    "this_week": [
-      {
-        "date": "2026-11-23",
-        "lunch": [
-          "Nakkikastike",
-          "Perunat",
-          "Kasvissekoitus",
-          "Kurkkuviipale mausteliemessä",
-          "Jäävuorisalaatti",
-          "Tomaattiviipale",
-          "Kurkkusuikale",
-          "Porkkanaraaste"
-        ],
-        "ok": true,
-        "vegetarian_lunch": [
-          "Kasviskastike",
-          "Perunat",
-          "Kasvissekoitus",
-          "Kurkkuviipale mausteliemessä",
-          "Jäävuorisalaatti",
-          "Tomaattiviipale",
-          "Kurkkusuikale",
-          "Porkkanaraaste"
-        ]
-      },
-      {
-        "date": "2026-11-24",
-        "lunch": [
-          "Pinaattikeitto",
-          "Bataatti-porkkana-perunasosekeitto",
-          "Kananmuna",
-          "Sämpylä",
-          "Ruisleipä, pala",
-          "Mansikkakiisseli"
-        ],
-        "ok": true,
-        "vegetarian_lunch": []
-      },
-      {
-        "date": "2026-11-25",
-        "lunch": [
-          "Kalapuikko",
-          "Perunat",
-          "Kermaviili-sinappi-kurkkukastike",
-          "Herne",
-          "Jäävuorisalaatti",
-          "Kurkkusuikale",
-          "Tomaattilohko",
-          "Punajuurisalaatti"
-        ],
-        "ok": true,
-        "vegetarian_lunch": [
-          "Kasviskepukka",
-          "Perunat",
-          "Kermaviili-sinappi-kurkkukastike",
-          "Jäävuorisalaatti",
-          "Herne",
-          "Kurkkusuikale",
-          "Tomaattilohko",
-          "Punajuurisalaatti"
-        ]
-      },
-      {
-        "date": "2026-11-26",
-        "lunch": [
-          "Kalkkunakiusaus",
-          "Salaatti, Persikkainen salaatti",
-          "Paprikasuikale",
-          "Porkkana-chili-punakaalisalaatti",
-          "Tomaattikuutio",
-          "Omena"
-        ],
-        "ok": true,
-        "vegetarian_lunch": [
-          "Yrtti-juustokiusaus",
-          "Salaatti, Persikkainen salaatti",
-          "Paprikasuikale",
-          "Porkkana-chili-punakaalisalaatti",
-          "Tomaattikuutio",
-          "Mandariini"
-        ]
-      },
-      {
-        "date": "2026-11-27",
-        "lunch": [
-          "Pikku-jouluateria",
-          "Piparipihvi",
-          "Perunasose",
-          "Uunipunajuuret",
-          "Murennettu sinihomejuusto",
-          "Jäävuorisalaatti",
-          "Kurkkukuutio",
-          "Tomaattikuutio",
-          "Metsäsienisalaatti"
-        ],
-        "ok": true,
-        "vegetarian_lunch": [
-          "Pikku-jouluateria",
-          "Kasvispyörykkä",
-          "Perunasose",
-          "Uunipunajuuret",
-          "Murennettu sinihomejuusto",
-          "Jäävuorisalaatti",
-          "Kurkkukuutio",
-          "Tomaattikuutio",
-          "Metsäsienisalaatti"
-        ]
-      }
     ]
   },
   "errors": {},
-  "generated_at": "2026-11-29T21:47:37.567648+00:00",
+  "generated_at": "2026-11-30T15:35:20.545303+00:00",
   "warnings": {}
 }
