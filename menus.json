@@ -272,7 +272,7 @@
         ],
         "ok": true,
         "vegetarian_lunch": [
-          "Härkäpapukastike",
+          "Härkäpapu-porkkanakastike",
           "Perunasose",
           "Metsäsienisalaatti",
           "Puolukkahillo",
@@ -304,6 +304,6 @@
     ]
   },
   "errors": {},
-  "generated_at": "2026-12-01T22:44:21.156290+00:00",
+  "generated_at": "2026-12-03T03:54:24.052521+00:00",
   "warnings": {}
 }
