@@ -277,13 +277,13 @@
         "lunch": [
           "Lohikeitto",
           "Saaristolaisleipä",
-          "Mehukiisseli"
+          "Appelsiinikiisseli"
         ],
         "ok": true,
         "vegetarian_lunch": [
           "Kermainen parsakaalikeitto",
           "Saaristolaisleipä",
-          "Mehukiisseli"
+          "Appelsiinikiisseli"
         ]
       },
       {
@@ -303,6 +303,6 @@
     ]
   },
   "errors": {},
-  "generated_at": "2026-12-08T15:34:58.285201+00:00",
+  "generated_at": "2026-12-09T17:58:49.742885+00:00",
   "warnings": {}
 }
