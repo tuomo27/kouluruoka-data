@@ -225,7 +225,7 @@
         ],
         "ok": true,
         "vegetarian_lunch": [
-          "Soija-kukkakaalikastike",
+          "Soija-Ratatoillekastike",
           "Perunat",
           "Jäävuorisalaatti",
           "Kurkkusuikale"
@@ -254,7 +254,9 @@
           "Luumu-rusinakeitto",
           "Mansikkakeitto",
           "Sokeri",
-          "Kaneli"
+          "Kaneli",
+          "Saaristolaispalaleipä",
+          "Joulukinkku"
         ],
         "ok": true,
         "vegetarian_lunch": []
@@ -262,6 +264,6 @@
     ]
   },
   "errors": {},
-  "generated_at": "2026-12-16T00:27:20.851585+00:00",
+  "generated_at": "2026-12-16T15:27:15.949953+00:00",
   "warnings": {}
 }
