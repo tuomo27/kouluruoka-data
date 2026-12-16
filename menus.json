@@ -102,15 +102,35 @@
     "next_week": [
       {
         "date": "2026-12-21",
-        "lunch": [],
+        "lunch": [
+          "Liha-perunasoselaatikko",
+          "Jäävuorisalaatti",
+          "Kurkkukuutio",
+          "Tomaattilohko",
+          "Maissi"
+        ],
         "ok": true,
-        "vegetarian_lunch": []
+        "vegetarian_lunch": [
+          "Kasviskiusaus",
+          "Jäävuorisalaatti",
+          "Kurkkukuutio",
+          "Tomaattilohko",
+          "Maissi"
+        ]
       },
       {
         "date": "2026-12-22",
-        "lunch": [],
+        "lunch": [
+          "Kokkien erikoiset",
+          "Lohkoperuna",
+          "Valkosipulimajoneesi"
+        ],
         "ok": true,
-        "vegetarian_lunch": []
+        "vegetarian_lunch": [
+          "Kokkien erikoiset",
+          "Lohkoperuna",
+          "Valkosipulimajoneesi"
+        ]
       },
       {
         "date": "2026-12-23",
@@ -242,8 +262,6 @@
     ]
   },
   "errors": {},
-  "generated_at": "2026-12-14T20:59:55.581741+00:00",
-  "warnings": {
-    "child_2_next_week": "The source responded successfully, but next week's lunch items have not been published yet."
-  }
+  "generated_at": "2026-12-16T00:27:20.851585+00:00",
+  "warnings": {}
 }
