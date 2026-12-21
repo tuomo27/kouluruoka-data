@@ -2,6 +2,43 @@
   "child_1": {
     "next_week": [
       {
+        "date": "2026-12-28",
+        "day": "maanantai",
+        "holiday": "Joululoma",
+        "lunch": [],
+        "school_holiday": true
+      },
+      {
+        "date": "2026-12-29",
+        "day": "tiistai",
+        "holiday": "Joululoma",
+        "lunch": [],
+        "school_holiday": true
+      },
+      {
+        "date": "2026-12-30",
+        "day": "keskiviikko",
+        "holiday": "Joululoma",
+        "lunch": [],
+        "school_holiday": true
+      },
+      {
+        "date": "2026-12-31",
+        "day": "torstai",
+        "holiday": "Joululoma",
+        "lunch": [],
+        "school_holiday": true
+      },
+      {
+        "date": "2027-01-01",
+        "day": "perjantai",
+        "holiday": "Joululoma",
+        "lunch": [],
+        "school_holiday": true
+      }
+    ],
+    "this_week": [
+      {
         "date": "2026-12-21",
         "day": "maanantai",
         "lunch": [
@@ -42,64 +79,57 @@
         "lunch": [],
         "school_holiday": true
       }
-    ],
-    "this_week": [
-      {
-        "date": "2026-12-14",
-        "day": "maanantai",
-        "lunch": [
-          "Kirjolohikiusausta",
-          "Salaattia",
-          "Lämmin kasvis"
-        ]
-      },
-      {
-        "date": "2026-12-15",
-        "day": "tiistai",
-        "lunch": [
-          "Broileria omenakastikkeessa",
-          "Täysjyväriisiä",
-          "Salaattia"
-        ]
-      },
-      {
-        "date": "2026-12-16",
-        "day": "keskiviikko",
-        "lunch": [
-          "Joulukinkkua",
-          "Sinappista kastiketta",
-          "Rosollinkastike",
-          "Lanttulaatikkoa",
-          "Porkkanalaatikkoa",
-          "Keitettyjä perunoita",
-          "Puolukka-pipariherkku",
-          "Pehmeä leipä",
-          "Salaattia"
-        ]
-      },
-      {
-        "date": "2026-12-17",
-        "day": "torstai",
-        "lunch": [
-          "Pinaatti-raejuustonapit",
-          "Chilimajoneesi",
-          "Keitettyjä perunoita",
-          "Pehmeä leipä",
-          "Salaattia"
-        ]
-      },
-      {
-        "date": "2026-12-18",
-        "day": "perjantai",
-        "lunch": [
-          "Jauheliha-pastavuoka",
-          "Salaattia"
-        ]
-      }
     ]
   },
   "child_2": {
     "next_week": [
+      {
+        "date": "2026-12-28",
+        "day": "maanantai",
+        "holiday": "Joululoma",
+        "lunch": [],
+        "ok": true,
+        "school_holiday": true,
+        "vegetarian_lunch": []
+      },
+      {
+        "date": "2026-12-29",
+        "day": "tiistai",
+        "holiday": "Joululoma",
+        "lunch": [],
+        "ok": true,
+        "school_holiday": true,
+        "vegetarian_lunch": []
+      },
+      {
+        "date": "2026-12-30",
+        "day": "keskiviikko",
+        "holiday": "Joululoma",
+        "lunch": [],
+        "ok": true,
+        "school_holiday": true,
+        "vegetarian_lunch": []
+      },
+      {
+        "date": "2026-12-31",
+        "day": "torstai",
+        "holiday": "Joululoma",
+        "lunch": [],
+        "ok": true,
+        "school_holiday": true,
+        "vegetarian_lunch": []
+      },
+      {
+        "date": "2027-01-01",
+        "day": "perjantai",
+        "holiday": "Joululoma",
+        "lunch": [],
+        "ok": true,
+        "school_holiday": true,
+        "vegetarian_lunch": []
+      }
+    ],
+    "this_week": [
       {
         "date": "2026-12-21",
         "lunch": [
@@ -159,111 +189,12 @@
         "school_holiday": true,
         "vegetarian_lunch": []
       }
-    ],
-    "this_week": [
-      {
-        "date": "2026-12-14",
-        "lunch": [
-          "Lasagne",
-          "Salaattisekoitus",
-          "Punajuurisalaatti",
-          "Porkkanaraaste",
-          "Kurkkusuikale"
-        ],
-        "ok": true,
-        "vegetarian_lunch": [
-          "Kasvislasagne",
-          "Salaattisekoitus",
-          "Punajuurisalaatti",
-          "Porkkanaraaste",
-          "Kurkkusuikale"
-        ]
-      },
-      {
-        "date": "2026-12-15",
-        "lunch": [
-          "Jouluinen lounas",
-          "Lihapyörykät",
-          "Perunasose",
-          "Kerma-sinappikastike",
-          "Joulukinkku",
-          "Porkkanalaatikko",
-          "Lanttulaatikko",
-          "Vihreä salaatti",
-          "Rosolli",
-          "Metsäsienisalaatti",
-          "Sipulisilli",
-          "Salaatti, lohi-perunasalaatti",
-          "Saaristolaispalaleipä",
-          "Kinuski rahka"
-        ],
-        "ok": true,
-        "vegetarian_lunch": [
-          "Jouluinen lounas",
-          "Kasvis-papukroketti",
-          "Vegaaninen joulukinkku",
-          "Perunasose",
-          "Kerma-sinappikastike",
-          "Porkkanalaatikko",
-          "Lanttulaatikko",
-          "Vihreä salaatti",
-          "Rosolli",
-          "Metsäsienisalaatti",
-          "Sipulisilli",
-          "Salaatti, lohi-perunasalaatti",
-          "Saaristolaispalaleipä",
-          "Kinuski rahka"
-        ]
-      },
-      {
-        "date": "2026-12-16",
-        "lunch": [
-          "Jauhelihakastike",
-          "Perunat",
-          "Jäävuorisalaatti",
-          "Kurkkusuikale"
-        ],
-        "ok": true,
-        "vegetarian_lunch": [
-          "Soija-Ratatoillekastike",
-          "Perunat",
-          "Jäävuorisalaatti",
-          "Kurkkusuikale"
-        ]
-      },
-      {
-        "date": "2026-12-17",
-        "lunch": [
-          "Punainen broilerkeitto",
-          "Vaalea vuokaleipä",
-          "Ruisleipä, pala",
-          "Hedelmä"
-        ],
-        "ok": true,
-        "vegetarian_lunch": [
-          "Punainen Kasviskeitto",
-          "Vaalea vuokaleipä",
-          "Ruisleipä, pala",
-          "Hedelmä"
-        ]
-      },
-      {
-        "date": "2026-12-18",
-        "lunch": [
-          "Riisipuuro",
-          "Luumu-rusinakeitto",
-          "Mansikkakeitto",
-          "Sokeri",
-          "Kaneli",
-          "Saaristolaispalaleipä",
-          "Joulukinkku"
-        ],
-        "ok": true,
-        "vegetarian_lunch": []
-      }
     ]
   },
   "errors": {},
-  "generated_at": "2026-12-20T18:31:02.140563+00:00",
-  "warnings": {}
+  "generated_at": "2026-12-21T11:54:57.572335+00:00",
+  "warnings": {
+    "child_1_next_week": "School holiday; no school lunch expected.",
+    "child_2_next_week": "School holiday; no school lunch expected."
+  }
 }
